@@ -1,0 +1,1 @@
+[Home](https://github.com/taisan11/Och/wiki/Home)
